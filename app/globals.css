@@ -120,3 +120,38 @@ footer a:hover { color: #1B63FF; }
 .past-list { opacity: 0; transform: translateY(-4px); transition: opacity 140ms ease, transform 200ms ease; }
 .past-panel.is-open .past-list { opacity: 1; transform: translateY(0); transition: opacity 240ms ease 30ms, transform 280ms cubic-bezier(.22, 1, .36, 1); }
 @media (prefers-reduced-motion: reduce) { .past-panel, .past-panel.is-open, .past-list, .past-panel.is-open .past-list { transition: none; } }
+
+/* Cover the browser safe area and everything above the sticky mobile nav. */
+@media (max-width: 700px) {
+  .nav::before {
+    top: -100vh;
+    background: linear-gradient(to bottom, #fff 0%, #fff calc(100% - 28px), rgba(255, 255, 255, 0) 100%);
+  }
+}
+
+@media (max-width: 700px) {
+  .media, .past-media { border-radius: 10px; }
+}
+
+/* Case-study metadata and closing typography. */
+.past-button .past-toggle { display: inline-flex; width: 18px; height: 18px; align-items: center; justify-content: center; flex: 0 0 18px; font-size: 18px; line-height: 1; }
+.project-header h2, .project-header .label { color: #1E252F; font-size: 15px; font-weight: 500; }
+.intro h1, footer p { color: #1E252F; }
+
+/* Content typography; navigation, hero and footer keep their own styles. */
+.project-header h2, .project-header .label, .past-project h2 {
+  color: #1E252F;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.project-header p:not(.label), .narrative, .past-project p, .past-link-placeholder {
+  color: #464B52;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.eyebrow, .past-button { font-size: 16px; line-height: 1.4; }
+
+
+.eyebrow, .eyebrow span, .past-button { color: #1E252F; font-size: 13px; line-height: 1.4; }
