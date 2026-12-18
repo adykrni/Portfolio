@@ -5,8 +5,8 @@ import { useRef, useState } from 'react';
 const pastProjects = [
   { name: 'myAudi app', description: 'Shipped dashboard and management features to improve the connected vehicle experience for Audi owners via the myAudi app.', linkLabel: 'myAudi app', href: 'https://www.audi.co.uk/en/owners/audi-connect/my-audi/' },
   { name: 'Audi - Alpha DS', description: 'Refactored the design system to ship the new visual language for Audi’s web and app product teams.', linkLabel: 'Audi website', href: 'https://www.audi.de/de/' },
-  { name: 'Adidas CLICK', description: 'Redesigned the Athlete management dashboard by improving the buying experience for the athlete managers.' },
-  { name: 'KLM Holidays', description: 'Shipped a 0→1 design system for KLM holidays resulting in faster development cycles for product teams.' },
+  { name: 'Adidas CLICK', description: 'Redesigned the athlete management dashboard by improving the buying experience for athlete managers.' },
+  { name: 'KLM Holidays', description: 'Shipped a 0→1 design system for KLM Holidays, resulting in faster development cycles for product teams.' },
 ];
 
 function ExternalIcon() {
