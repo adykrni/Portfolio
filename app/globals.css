@@ -221,3 +221,25 @@ footer a:hover { color: #1B63FF; }
 .project-header h2, .project-header .label, .past-project h2 { font-weight: 500; }
 .case-caption { color: #69717C; }
 #orintis .project-image { aspect-ratio: 45 / 32; }
+
+/* Resume: the CV's single-column hierarchy, adapted for the web. */
+.resume-content { max-width: 960px; margin: 120px auto 100px; font-family: 'Instrument Sans', Arial, sans-serif; color: #1E252F; font-size: 16px; line-height: 1.5; }
+.resume-header h1 { margin: 0 0 12px; font-size: 26px; line-height: 1.2; font-weight: 500; }
+.resume-contact, .resume-role-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0; color: #464B5A; }
+.resume-contact > *:not(:last-child)::after, .resume-role-heading > *:not(:last-child)::after { content: ''; display: inline-block; height: 1.05em; border-right: 1px solid #aeb7c5; margin: 0 15px; vertical-align: -.15em; }
+.resume-contact a { text-decoration: underline; text-underline-offset: 3px; }
+.resume-contact a:hover { color: #1B63FF; }
+.resume-header > p { margin: 20px 0 0; }
+.resume-section { border-top: 1px solid #cfd2d6; padding-top: 28px; margin-top: 28px; }
+.resume-section h2 { margin: 0 0 18px; font-size: 18px; font-weight: 600; }
+.resume-role + .resume-role { margin-top: 32px; }
+.resume-role-heading { margin: 0 0 7px; font-size: 16px; line-height: 1.5; font-weight: 400; }
+.resume-project { margin-top: 12px; }
+.resume-project h4, .resume-education h3 { margin: 0 0 8px; font-size: 16px; font-weight: 500; }
+.resume-content ul { margin: 8px 0 0; padding-left: 23px; }
+.resume-content li { padding-left: 2px; margin: 0 0 10px; }
+.resume-content li:last-child { margin-bottom: 0; }
+.resume-skill-name { font-weight: 500; }
+.resume-education > div + div { margin-top: 24px; }
+.resume-education { padding-bottom: 28px; border-bottom: 1px solid #cfd2d6; }
+@media (max-width: 700px) { .resume-content { margin: 74px auto 64px; font-size: 16px; } .resume-header h1 { font-size: 24px; } .resume-contact, .resume-role-heading { row-gap: 6px; } .resume-contact > *:not(:last-child)::after, .resume-role-heading > *:not(:last-child)::after { margin: 0 9px; } .resume-role + .resume-role { margin-top: 28px; } }

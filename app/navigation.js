@@ -26,5 +26,5 @@ export default function Navigation() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-  return <nav className={`nav${hidden ? ' nav-hidden' : ''}`} aria-label="Main navigation"><a className="nav-work" href="#work">Work</a><a className="nav-about" href="#about">About</a><a className="nav-resume" href="#contact">Resume</a><a className="nav-email" href="mailto:adityakulkarni1894@gmail.com">Email <ExternalIcon /></a><a className="nav-linkedin" href="https://www.linkedin.com/in/adityakulkarni181194/" target="_blank" rel="noopener noreferrer">LinkedIn <ExternalIcon /></a></nav>;
+  return <nav className={`nav${hidden ? ' nav-hidden' : ''}`} aria-label="Main navigation"><a className="nav-work" href="/#work">Work</a><a className="nav-about" href="/#about">About</a><a className="nav-resume" href="/resume">Resume</a><a className="nav-email" href="mailto:adityakulkarni1894@gmail.com">Email <ExternalIcon /></a><a className="nav-linkedin" href="https://www.linkedin.com/in/adityakulkarni181194/" target="_blank" rel="noopener noreferrer">LinkedIn <ExternalIcon /></a></nav>;
 }
